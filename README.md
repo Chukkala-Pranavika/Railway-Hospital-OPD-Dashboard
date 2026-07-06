@@ -54,6 +54,10 @@ This project is an interactive **Power BI Dashboard** developed to analyze Railw
 
 ---
 
+## 📝 Dataset Note
+
+This project uses a self-created sample dataset for demonstration and learning purposes. The data does not represent any real hospital records.
+
 ## 📈 Key Insights
 - Cardiology recorded the highest number of OPD visits.
 - Pediatrics had the highest number of registered patients.
