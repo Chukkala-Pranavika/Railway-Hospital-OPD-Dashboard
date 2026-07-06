@@ -1,7 +1,7 @@
 # 🚆 Railway Hospital OPD Dashboard
 
 ## 📌 Project Overview
-This project is an interactive Power BI dashboard developed to analyze Railway Hospital OPD (Outpatient Department) data. It provides insights into patient visits, department performance, patient demographics, and doctor allocation to support hospital management in making informed decisions.
+This project is an interactive **Power BI Dashboard** developed to analyze Railway Hospital OPD (Outpatient Department) data. It provides insights into patient visits, department performance, patient demographics, and doctor allocation to support hospital management in making informed decisions.
 
 ---
 
@@ -22,7 +22,7 @@ This project is an interactive Power BI dashboard developed to analyze Railway H
 
 ## 📊 Dashboard Pages
 
-### 1. Hospital Overview
+### 🏥 Hospital Overview
 - Total Patients
 - Total Visits
 - Department Filter
@@ -31,7 +31,7 @@ This project is an interactive Power BI dashboard developed to analyze Railway H
 - OPD Visits Trend
 - Doctor Room Allocation
 
-### 2. Patient Analysis
+### 👥 Patient Analysis
 - Total Patients
 - Departments Covered
 - Gender Filter
@@ -42,29 +42,15 @@ This project is an interactive Power BI dashboard developed to analyze Railway H
 
 ---
 
-## 📂 Project Structure
-
-Dataset/
-- Railway Hospital OPD Dataset.xlsx
-
-Power BI/
-- Railway_Hospital_OPD_Dashboard.pbix
-
-Documentation/
-- Hospital_Overview_Dashboard.png
-- Patient_Analysis_Dashboard.png
-
----
-
 ## 📷 Dashboard Preview
 
-### Hospital Overview
+### 🏥 Hospital Overview
 
-(Add the first screenshot here after uploading to GitHub)
+![Hospital Overview](Hospital_Overview_Dashboard.png)
 
-### Patient Analysis
+### 👥 Patient Analysis
 
-(Add the second screenshot here after uploading to GitHub)
+![Patient Analysis](Patient_Analysis_Dashboard.png)
 
 ---
 
@@ -72,10 +58,18 @@ Documentation/
 - Cardiology recorded the highest number of OPD visits.
 - Pediatrics had the highest number of registered patients.
 - Male and female patient distribution is balanced.
-- Most patients belong to the 36–50 age group.
+- Most patients belong to the **36–50** age group.
 - Employee and Wife categories account for the largest share of patients.
 
 ---
 
-## 👩‍💻 Created by
-Pranavika Chukkala
+## 📁 Files Included
+- 📊 Railway_Hospital_OPD_Dashboard.pbix
+- 📄 Railway_Hospital_Data.xlsx
+- 🖼️ Hospital_Overview_Dashboard.png
+- 🖼️ Patient_Analysis_Dashboard.png
+
+---
+
+## 👩‍💻 Created By
+**Pranavika Chukkala**
