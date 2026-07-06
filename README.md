@@ -56,7 +56,9 @@ This project is an interactive **Power BI Dashboard** developed to analyze Railw
 
 ## 📝 Dataset Note
 
-This project uses a self-created sample dataset for demonstration and learning purposes. The data does not represent any real hospital records.
+This project uses a **self-created sample dataset** developed solely for learning and portfolio purposes. It does **not** contain any real hospital or patient data.
+
+---
 
 ## 📈 Key Insights
 - Cardiology recorded the highest number of OPD visits.
